@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Temporary renders / test outputs
+*.mp4
+*.mov
+*.avi
+*.png
+*.wav
+*.mp3
